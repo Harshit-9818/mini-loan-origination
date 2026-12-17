@@ -1,0 +1,62 @@
+Maven build output & compiled binaries
+
+target/
+*.jar
+*.war
+*.ear
+*.class
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+Runtime generated outputs (CSV reports & Application Forms)
+
+output/reports/.csv
+output/application_forms/.txt
+
+Local DB credentials (uncomment if you commit application.properties.example instead)
+
+config/application.properties
+
+Logs & temporary files
+
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+IntelliJ IDEA
+
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+Eclipse / STS
+
+.classpath
+.project
+.settings/
+bin/
+
+VS Code
+
+.vscode/
+
+OS generated files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+Archives & personal study prep files
+
+.zip
+Study_Document.md
+Mini_Loan_Origination_Study_Guide.

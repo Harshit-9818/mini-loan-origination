@@ -1,0 +1,39 @@
+========================================================================
+                 NEWGEN MINI LOAN ORIGINATION SYSTEM                    
+                 OFFICIAL LOAN APPLICATION & APPROVAL FORM              
+========================================================================
+Application Number : PL-20261218-5843B9
+Generated On       : 2026-12-18 00:15:20
+Current Status     : APPROVED
+Branch             : DEL01 - Delhi
+------------------------------------------------------------------------
+1. APPLICANT DETAILS
+------------------------------------------------------------------------
+Customer ID        : 3
+Applicant Name     : Test
+Date of Birth      : 2002-04-28
+Mobile Number      : 6583553758
+Address            : abc chowk
+KYC Details        : PAN: AAHHV2673G
+------------------------------------------------------------------------
+2. LOAN & FINANCIAL DETAILS
+------------------------------------------------------------------------
+Product            : PERSONAL
+Approved Amount    : INR 1,00,000.00
+Approved Tenure    : 12 months
+Interest Rate (p.a): 12.00%
+Proposed EMI       : INR 8,884.88
+Monthly Net Income : INR 50,000.00
+Monthly Obligations: INR 2,000.00
+Calculated FOIR    : 21.77%
+Co-Borrower        : No
+------------------------------------------------------------------------
+3. APPROVAL SIGN-OFF
+------------------------------------------------------------------------
+Submitted At       : 2026-12-18 00:10:34
+Reviewed By        : REV001 (at 2026-12-18 00:13:34)
+Credit Approved By : CRD001 (at 2026-12-18 00:15:20)
+Remarks            : Approved
+========================================================================
+  This is a system-generated document triggered upon Credit Approval.   
+========================================================================
